@@ -14,10 +14,10 @@ Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (l
 
 ## 2. Tập A: sửa tay và tune
 
-| Cấu hình | Xóa | Thêm | Sửa | Chi phí |
-|---|---:|---:|---:|---:|
-| Gốc | 41 | 2 | 1 | 14.8 |
-| `best_config.json` | 29 | 2 | 1 | 11.2 |
+| Cấu hình           | Xóa | Thêm | Sửa | Chi phí |
+| ------------------ | --: | ---: | --: | ------: |
+| Gốc                |  41 |    2 |   1 |    14.8 |
+| `best_config.json` |  29 |    2 |   1 |    11.2 |
 
 - Tham số đã đổi trong `best_config.json`: `score_thr` từ 0.1 lên 0.3 và `min_points` từ 0 lên 10.
 - Kết quả leave-one-out: bỏ `s02f11`, cấu hình chọn là `score_thr=0.4`, `min_points=10`, chi phí 6.3 (tốt nhất có thể 4.2); bỏ `s04f12`, cấu hình chọn là `score_thr=0.3`, `min_points=10`, chi phí 2.4 (tốt nhất có thể 1.8); bỏ `s05f15`, cấu hình chọn là `score_thr=0.3`, `min_points=10`, chi phí 4.6 (tốt nhất có thể 3.5).
@@ -35,8 +35,8 @@ Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (l
 Số đo từ `scripts/pp_prelabel.py --frames d14_<ID>/frames_B.txt --config d14_<ID>/best_config.json --gt d14_<ID>/ref_B.json`:
 
 | Xóa | Thêm | Sửa | Chi phí |
-|---:|---:|---:|---:|
-| 101 | 30 | 3 | 61.8 |
+| --: | ---: | --: | ------: |
+| 101 |   30 |   3 |    61.8 |
 
 - Loại thao tác tốn chi phí nhất ở tập B: xóa 101 hộp (30.3 điểm chi phí), sát với thêm 30 hộp (30.0 điểm); sửa 3 hộp (1.5 điểm).
 
